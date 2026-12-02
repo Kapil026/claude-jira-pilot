@@ -1,0 +1,19 @@
+@startuml
+!include <C4/C4_Container>
+title taskapi — container view
+
+Person(client, "API client", "Any HTTP client or the test suite")
+
+System_Boundary(taskapi, "taskapi") {
+  Container(api, "Task API", "Python 3.11+, FastAPI", "REST endpoints for creating, listing, updating and deleting tasks")
+  ContainerDb(store, "Task store", "In-memory dict", "Holds tasks for the lifetime of the app instance")
+}
+
+System_Ext(ci, "GitHub Actions", "Runs scripts/verify.sh on every PR and push to main")
+
+Rel(client, api, "Calls", "HTTP/JSON")
+Rel(api, store, "Reads and writes tasks")
+Rel(ci, api, "Lints, type-checks and tests")
+
+LAYOUT_WITH_LEGEND()
+@enduml

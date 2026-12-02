@@ -42,4 +42,7 @@ packages = ["taskapi"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
+addopts = "-q --strict-markers"
+markers = [
+    "regression: guards core existing behaviour; must never be removed or weakened",
+]

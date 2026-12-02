@@ -1,0 +1,22 @@
+@startuml
+!include <C4/C4_Component>
+title taskapi — component view of the Task API
+
+Person(client, "API client", "Any HTTP client or the test suite")
+
+Container_Boundary(api, "Task API (FastAPI)") {
+  Component(main, "App factory", "src/taskapi/main.py", "create_app(): builds the app, attaches a TaskStore, registers routers")
+  Component(routes, "Task routes", "src/taskapi/api/tasks.py", "/tasks endpoints; maps TaskNotFoundError to 404")
+  Component(service, "Task service", "src/taskapi/domain/service.py", "TaskStore CRUD and sort_by_priority")
+  Component(models, "Models", "src/taskapi/domain/models.py", "Pydantic models: Task, TaskCreate, TaskUpdate, Status, Priority")
+}
+
+Rel(client, routes, "Calls", "HTTP/JSON")
+Rel(main, routes, "Registers")
+Rel(main, service, "Creates TaskStore")
+Rel(routes, service, "Calls")
+Rel(routes, models, "Validates requests and responses with")
+Rel(service, models, "Creates and updates")
+
+LAYOUT_WITH_LEGEND()
+@enduml

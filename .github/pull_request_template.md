@@ -1,13 +1,19 @@
 ## Ticket
-[SCRUM-0](https://kapilkumar9514.atlassian.net/browse/SCRUM-0) · Task type: <!-- Bug fix | Feature by pattern | Unit tests --> · Skill: <!-- skill name -->
+[KEY](https://kapilkumar9514.atlassian.net/browse/KEY) · Task type: <!-- Bug fix | Feature by pattern | Unit tests --> · Skill: <!-- name --> · Size: <!-- size:S | size:M | size:L -->
 
-## What changed and why
-<!-- 2–4 sentences. Pattern copied from: path/to/file.py -->
+## What
+<!-- 1–3 sentences -->
 
-## Acceptance criteria → evidence
-| # | Criterion | Test | Result |
+## Why
+<!-- Problem from the ticket and who it affects -->
+
+## How
+<!-- Bullets. Pattern copied from: path/to/file.py. Flags / config / migrations. -->
+
+## Traceability matrix
+| AC / Case | Test | Kind | Result |
 |---|---|---|---|
-| 1 |  | `tests/...::test_...` | pass |
+| AC1 | `tests/...::test_...` | positive | pass |
 
 ## Test-first evidence
 <!-- Failing test name + one-line failure before the fix. "None" for test-only changes. -->
@@ -16,6 +22,7 @@
 ```
 <!-- paste the "===== verify summary =====" block from scripts/verify.sh -->
 ```
+Baseline comparison: no previously passing test fails.
 
 ## Scope check
 Files changed:
@@ -23,8 +30,15 @@ Files changed:
 
 Outside ticket scope: none
 
-## Risks and things to check
--
+## Risks / Rollback
+- Risk:
+- Rollback:
+
+## Docs
+<!-- CHANGELOG / MIGRATION / README / API docs updated, or "None needed" -->
+
+## Release note
+<!-- One user-facing line, or "None (internal change)" -->
 
 ## Session
 <!-- Claude session link -->
