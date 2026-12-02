@@ -26,7 +26,10 @@ def list_tasks(sort: str | None = None, store: TaskStore = Depends(get_store)) -
 
 @router.get("/{task_id}")
 def get_task(task_id: int, store: TaskStore = Depends(get_store)) -> Task:
-    return store.get(task_id)
+    try:
+        return store.get(task_id)
+    except TaskNotFoundError as exc:
+        raise HTTPException(status_code=404, detail="Task not found") from exc
 
 
 @router.patch("/{task_id}")
