@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="991px" preserveAspectRatio="none" style="width:730px;height:991px;" version="1.1" viewBox="0 0 730 991" width="730px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="369" x="179.5" y="17.4375">taskapi — component view of the Task API</text><!--MD5=[7442f3b126ee602ae02566c1a49e158a]
+cluster api--><rect fill="#FFFFFF" height="768" style="stroke: #444444; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" width="470" x="223.5" y="45.7793"/><text fill="#444444" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="145" x="386" y="63.2793">Task API (FastAPI)</text><text fill="#444444" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="66" x="425.5" y="78.7637">[Container]</text><!--MD5=[53ccf4b3ee6cf4337a0ab93ac09644f3]
+entity main--><rect fill="#85BBF0" height="121.6367" style="stroke: #78A8D8; stroke-width: 1.5;" width="214" x="372.5" y="97.7793"/><text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="93" x="433" y="123.2793">App factory</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="120" x="419.5" y="138.7637">[src/taskapi/main.py]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="481.5" y="155.2207"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="190" x="382.5" y="172.1602">create_app(): builds the app,</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="144" x="405.5" y="189.0996">attaches a TaskStore,</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="107" x="426" y="206.0391">registers routers</text><!--MD5=[800abf3622c134f85427057589664eb8]
+entity routes--><rect fill="#85BBF0" height="104.6973" style="stroke: #78A8D8; stroke-width: 1.5;" width="196" x="263.5" y="311.7793"/><text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="94" x="314.5" y="337.2793">Task routes</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="143" x="290" y="352.7637">[src/taskapi/api/tasks.py]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="363.5" y="369.2207"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="153" x="283" y="386.1602">/tasks endpoints; maps</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="176" x="273.5" y="403.0996">TaskNotFoundError to 404</text><!--MD5=[38bfa9dc6018363cafe15f923a4b8db9]
+entity service--><rect fill="#85BBF0" height="104.6973" style="stroke: #78A8D8; stroke-width: 1.5;" width="217" x="460" y="493.7793"/><text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="101" x="518" y="519.2793">Task service</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="180" x="478.5" y="534.7637">[src/taskapi/domain/service.py]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="570.5" y="551.2207"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="197" x="470" y="568.1602">TaskStore CRUD and sort_by_</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="46" x="545.5" y="585.0996">priority</text><!--MD5=[aa3b458352135463a5a0f2d2a48ef4d9]
+entity models--><rect fill="#85BBF0" height="121.6367" style="stroke: #78A8D8; stroke-width: 1.5;" width="199" x="341" y="675.7793"/><text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="58" x="411.5" y="701.2793">Models</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="179" x="351" y="716.7637">[src/taskapi/domain/models.py]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="442.5" y="733.2207"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="153" x="362" y="750.1602">Pydantic models: Task,</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="169" x="354" y="767.0996">TaskCreate, TaskUpdate,</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="96" x="392.5" y="784.0391">Status, Priority</text><!--MD5=[4a65e84059005d12693a083370a06717]
+entity client--><rect fill="#08427B" height="90.1777" style="stroke: #073B6F; stroke-width: 1.5;" width="201" x="6" y="113.7793"/><text fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="74" x="69.5" y="139.2793">API client</text><text fill="#FFFFFF" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="108.5" y="156.7012"/><text fill="#FFFFFF" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="177" x="16" y="173.6406">Any HTTP client or the test</text><text fill="#FFFFFF" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="31" x="91" y="190.5801">suite</text><!--MD5=[328f93346653ed2a4d43455edeb85759]
+link client to routes--><path d="M161.83,203.9393 C200.29,234.6293 251.8,275.7393 292.87,308.5093 " fill="none" id="client-&gt;routes" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="296.82,311.6593,292.2676,302.9257,292.9073,308.5463,287.2867,309.186,296.82,311.6593" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="33" x="280" y="263.373">Calls</text><text fill="#666666" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="78" x="257.5" y="278.1338">[HTTP/JSON]</text><!--MD5=[e4fc97166f64c0a9a75e876da040cdd8]
+link main to routes--><path d="M444.58,220.0093 C428.64,247.4893 409.88,279.8393 394.23,306.8393 " fill="none" id="main-&gt;routes" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="391.54,311.4693,399.5133,305.6877,394.0469,307.1431,392.5915,301.6767,391.54,311.4693" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="61" x="424.5" y="270.873">Registers</text><!--MD5=[3818eed75fb34080d23d77d7238b6cf2]
+link main to service--><path d="M493.41,220.0093 C510.36,293.4293 538.78,416.5493 555.37,488.4093 " fill="none" id="main-&gt;service" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="556.54,493.4893,558.4055,483.8187,555.4115,488.6183,550.612,485.6243,556.54,493.4893" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="121" x="539.5" y="369.373">Creates TaskStore</text><!--MD5=[ffb4b32755d89b0d80b44e5863bad44a]
+link routes to service--><path d="M420.82,416.8593 C447.24,439.8293 478.38,466.9193 505.24,490.2693 " fill="none" id="routes-&gt;service" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="509.17,493.6893,505.0116,484.7614,505.4,490.4049,499.7565,490.7933,509.17,493.6893" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="33" x="471.5" y="460.373">Calls</text><!--MD5=[fc483e3957a2b87cd9bedf0aa4bcd912]
+link routes to models--><path d="M325.78,417.1393 C297.29,465.3393 266.18,538.5493 292.5,598.7793 C304.69,626.6793 325.68,651.4393 348.08,671.9593 " fill="none" id="routes-&gt;models" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="351.99,675.4793,348.0126,666.4693,348.2871,672.1195,342.6369,672.394,351.99,675.4793" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="148" x="293.5" y="543.373">Validates requests and</text><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="97" x="319" y="559.1025">responses with</text><!--MD5=[f7e5d63bd2c5b0df97b9ea7dc0623dab]
+link service to models--><path d="M533.52,598.7893 C518.33,621.1593 500.37,647.6093 484.31,671.2693 " fill="none" id="service-&gt;models" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="481.33,675.6493,489.696,670.4523,484.1396,671.5133,483.0785,665.9569,481.33,675.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="512.5" y="642.373">Creates and updates</text><rect fill="#DDDDDD" height="132.5762" rx="5" ry="5" style="stroke: #000000; stroke-width: 1.0;" width="166" x="553" y="847.7793"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="601" y="868.3418"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="34" x="604" y="868.3418">Type</text><rect fill="#08427B" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="871.7188"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="583" y="885.2813"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="45" x="605" y="885.2813">person</text><rect fill="#686868" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="888.6582"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="583" y="902.2207"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="102" x="605" y="902.2207">external person</text><rect fill="#1168BD" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="905.5977"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="571" y="919.1602"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="47" x="605" y="919.1602">system</text><rect fill="#999999" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="922.5371"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="583" y="936.0996"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="605" y="936.0996">external system</text><rect fill="#438DD5" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="939.4766"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="571" y="953.0391"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="61" x="605" y="953.0391">container</text><rect fill="#85BBF0" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="559" y="956.416"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="571" y="969.9785"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="74" x="605" y="969.9785">component</text><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="854.7793" y2="854.7793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="871.7188" y2="871.7188"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="888.6582" y2="888.6582"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="905.5977" y2="905.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="922.5371" y2="922.5371"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="939.4766" y2="939.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="956.416" y2="956.416"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="713" y1="973.3555" y2="973.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="559" x2="559" y1="854.7793" y2="973.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="601" x2="601" y1="854.7793" y2="973.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="713" x2="713" y1="854.7793" y2="973.3555"/><!--MD5=[27668c469cd81ebe0fb42b164d773a54]
+@startuml
+
+
+
+
+
+skinparam defaultTextAlignment center
+
+skinparam wrapWidth 200
+skinparam maxMessageSize 150
+
+skinparam rectangle {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam database {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam Arrow {
+    Color #666666
+    FontColor #666666
+    FontSize 12
+}
+
+skinparam rectangle<<boundary>> {
+    Shadowing false
+    StereotypeFontSize 0
+    FontColor #444444
+    BorderColor #444444
+    BorderStyle dashed
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+
+skinparam rectangle<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+
+skinparam rectangle<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam rectangle<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+skinparam database<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam database<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+skinparam database<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<component>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #000000
+    BackgroundColor #85BBF0
+    BorderColor #78A8D8
+}
+
+skinparam database<<component>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #000000
+    BackgroundColor #85BBF0
+    BorderColor #78A8D8
+}
+
+
+
+
+
+title taskapi — component view of the Task API
+
+rectangle "==API client\n\n Any HTTP client or the test suite" <<person>> as client
+
+rectangle "==Task API (FastAPI)\n<size:12>[Container]</size>" <<boundary>> as api {
+  rectangle "==App factory\n//<size:12>[src/taskapi/main.py]</size>//\n\n create_app(): builds the app, attaches a TaskStore, registers routers" <<component>> as main
+  rectangle "==Task routes\n//<size:12>[src/taskapi/api/tasks.py]</size>//\n\n /tasks endpoints; maps TaskNotFoundError to 404" <<component>> as routes
+  rectangle "==Task service\n//<size:12>[src/taskapi/domain/service.py]</size>//\n\n TaskStore CRUD and sort_by_priority" <<component>> as service
+  rectangle "==Models\n//<size:12>[src/taskapi/domain/models.py]</size>//\n\n Pydantic models: Task, TaskCreate, TaskUpdate, Status, Priority" <<component>> as models
+}
+
+client - -> routes : "===Calls\n//<size:12>[HTTP/JSON]</size>//"
+main - -> routes : "===Registers"
+main - -> service : "===Creates TaskStore"
+routes - -> service : "===Calls"
+routes - -> models : "===Validates requests and responses with"
+service - -> models : "===Creates and updates"
+
+hide stereotype
+legend right
+|=              |= Type |
+|<#08427B>      | person |
+|<#686868>      | external person |
+|<#1168BD>   | system |
+|<#999999>      | external system |
+|<#438DD5>   | container |
+|<#85BBF0>   | component |
+endlegend
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

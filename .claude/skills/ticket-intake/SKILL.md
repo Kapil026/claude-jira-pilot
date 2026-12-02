@@ -6,16 +6,25 @@ description: First step of every Jira-to-PR run. Reads the Jira ticket, checks i
 
 Jira site: kapilkumar9514.atlassian.net · Project: SCRUM. Use the Atlassian connector for every Jira action.
 
-## 1. Read the ticket
-Fetch the issue with its description, labels and status. The description follows the template in
-`docs/jira-ticket-template.md`. Pull out: Task type, Repository, Context, Acceptance criteria,
-Repro steps (bugs), Out of scope.
+## 1. Read the ticket and its context
+1. Fetch the issue: description, labels, status, attachments, and **all comments**.
+2. Fetch the **parent** (Story or Epic) and any linked or blocking issues. Sub-tasks rarely
+   carry full context on their own.
+3. If a `[Claude Implementation Plan]` comment exists (from `ticket-scoping`), the latest one
+   is the starting plan.
+4. The description follows `docs/jira-ticket-template.md`. Pull out: Task type, Repository,
+   Context (entry points, reference to copy), Acceptance criteria, Examples, Edge cases,
+   Must-not-change, Change boundaries, Test plan, Out of scope, Open questions.
+   Older pilot tickets use the short template; treat missing sections as `N/A` only if the
+   ticket is a Tier 1 type and its acceptance criteria are complete.
 
 ## 2. Eligibility check — ALL must be true
-- Repository is this repo.
+- Repository is this repo, and the ticket covers only this repo.
 - Task type is one of: `Bug fix`, `Feature by pattern`, `Unit tests` (the skills that exist).
 - Every acceptance criterion can be checked by a test or a command.
 - Bug fixes have repro steps and an expected result.
+- Open questions (§18) is `none` or absent.
+- Blocking tickets (§0 Blocked by) are Done.
 - Nothing touches auth, secrets, CI config, dependencies, or files listed as out of scope.
 
 If any check fails → go to **Stop: blocked**. Do not write code.
