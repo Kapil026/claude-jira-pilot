@@ -38,6 +38,13 @@ def test_get_task_returns_existing_task(client: TestClient) -> None:
     assert response.json()["title"] == "A"
 
 
+def test_get_missing_task_returns_404(client: TestClient) -> None:
+    response = client.get("/tasks/99")
+
+    assert response.status_code == 404
+    assert response.json() == {"detail": "Task not found"}
+
+
 def test_update_task_changes_only_sent_fields(client: TestClient) -> None:
     client.post("/tasks", json={"title": "A", "priority": "low"})
 
