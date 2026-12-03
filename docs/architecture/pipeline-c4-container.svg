@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1756px" preserveAspectRatio="none" style="width:1190px;height:1756px;" version="1.1" viewBox="0 0 1190 1756" width="1190px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="652" x="268" y="17.4375">Jira-to-PR Automation — container view (trust zones shown as boundaries)</text><!--MD5=[93a4b9d7dfc3e7275c09e1c5cc1dd657]
+cluster atlassian--><rect fill="#FFFFFF" height="685" style="stroke: #444444; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" width="406" x="242.5" y="45.7793"/><text fill="#444444" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="390" x="250.5" y="63.2793">Trust zone 1 — Atlassian Cloud (customer tenant)</text><text fill="#444444" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="54" x="418.5" y="78.7637">[System]</text><!--MD5=[94294cf8ccb404900c21694a2d5b4fea]
+cluster anthropic--><rect fill="#FFFFFF" height="763.5" style="stroke: #444444; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" width="357" x="129.5" y="832.2793"/><text fill="#444444" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="341" x="137.5" y="849.7793">Trust zone 2 — Anthropic Cloud (managed)</text><text fill="#444444" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="54" x="281" y="865.2637">[System]</text><!--MD5=[476d0089c70b7feb8f1637564dce7085]
+cluster githubzone--><rect fill="#FFFFFF" height="504.5" style="stroke: #444444; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" width="500" x="653.5" y="822.7793"/><text fill="#444444" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="228" x="789.5" y="840.2793">Trust zone 3 — GitHub Cloud</text><text fill="#444444" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="54" x="876.5" y="855.7637">[System]</text><!--MD5=[ed435d10e1a76fc2644468ce9df5e410]
+entity jira--><rect fill="#438DD5" height="138.5762" style="stroke: #3C7FC0; stroke-width: 1.5;" width="229" x="259" y="360.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="89" x="329" y="386.2793">Jira project</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="122" x="312.5" y="401.7637">[Jira Cloud (SCRUM)]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="375.5" y="418.2207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="209" x="269" y="435.1602">Tickets written to the enterprise</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="270" y="452.0996">template; labels drive the state</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="208" x="269.5" y="469.0391">machine; comments carry plans</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="72" x="337.5" y="485.9785">and results</text><!--MD5=[c2dd5cd7d5d3cd0010b2305c2b6ed029]
+entity rule--><rect fill="#438DD5" height="138.5762" style="stroke: #3C7FC0; stroke-width: 1.5;" width="228" x="258.5" y="575.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="160" x="292.5" y="601.2793">Jira Automation rule</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="98" x="323.5" y="616.7637">[Jira Automation]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="374.5" y="633.2207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="204" x="268.5" y="650.1602">Sends only the issue key to the</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="207" x="269" y="667.0996">task trigger when claude-ready</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="192" x="274.5" y="684.0391">is added. The bearer token is</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="110" x="317.5" y="700.9785">stored in the rule</text><!--MD5=[375a92a8c9de268eff3fefd3dd2291ef]
+entity mcp--><rect fill="#438DD5" height="121.6367" style="stroke: #3C7FC0; stroke-width: 1.5;" width="218" x="266.5" y="133.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="187" x="282" y="159.2793">Atlassian MCP endpoint</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="135" x="308" y="174.7637">[Rovo MCP over OAuth]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="377.5" y="191.2207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="185" x="281" y="208.1602">Reads and writes Jira as the</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="276.5" y="225.0996">task owner, so the user's own</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="193" x="279" y="242.0391">project permissions still apply</text><!--MD5=[d9ff8e18332f885cb7c051c8f655f787]
+entity sched--><rect fill="#438DD5" height="138.5762" style="stroke: #3C7FC0; stroke-width: 1.5;" width="228" x="192.5" y="920.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="183" x="215" y="945.7793">Scheduled task service</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="175" x="219" y="961.2637">[Claude Code scheduled tasks]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="308.5" y="977.7207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="195" x="207" y="994.6602">Three tasks for scoping, build</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="208" x="202.5" y="1011.5996">and review. Fired on a schedule</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="199" x="205" y="1028.5391">, by API trigger or by a GitHub</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="37" x="288" y="1045.4785">event</text><!--MD5=[3cc8c711f13e618a9f246baa7cb77485]
+entity session--><rect fill="#438DD5" height="153.0957" style="stroke: #3C7FC0; stroke-width: 1.5;" width="229" x="193" y="1173.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="182" x="216.5" y="1199.2793">Cloud session sandbox</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="172" x="220" y="1214.7637">[Ephemeral Linux VM, Docker,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="121" x="247" y="1229.2832">Postgres, Playwright]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="309.5" y="1245.7402"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="205" x="203" y="1262.6797">One isolated session per ticket;</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="201" x="205" y="1279.6191">clones the repo, runs the skills,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="205.5" y="1296.5586">runs the tests. Destroyed after</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="46" x="284.5" y="1313.498">the run</text><!--MD5=[192e1387d56ac353277bfe9f6fdb8154]
+entity secrets--><path d="M192,1441.7793 C192,1431.7793 302.5,1431.7793 302.5,1431.7793 C302.5,1431.7793 413,1431.7793 413,1441.7793 L413,1569.3555 C413,1579.3555 302.5,1579.3555 302.5,1579.3555 C302.5,1579.3555 192,1579.3555 192,1569.3555 L192,1441.7793 " fill="#438DD5" style="stroke: #3C7FC0; stroke-width: 1.5;"/><path d="M192,1441.7793 C192,1451.7793 302.5,1451.7793 302.5,1451.7793 C302.5,1451.7793 413,1451.7793 413,1441.7793 " fill="none" style="stroke: #3C7FC0; stroke-width: 1.5;"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="199" x="203" y="1471.2793">Environment and secrets</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="174" x="215.5" y="1486.7637">[Managed environment config]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="304.5" y="1503.2207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="197" x="202" y="1520.1602">Network allowlist, setup script</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="214" y="1537.0996">cache, test-mode network</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="203.5" y="1554.0391">secrets the sandbox uses but</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="78" x="263.5" y="1570.9785">never reads</text><!--MD5=[ae38f3df50bbf8acf027574e6a8bac37]
+entity repo--><rect fill="#438DD5" height="138.5762" style="stroke: #3C7FC0; stroke-width: 1.5;" width="207" x="670" y="920.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="730" y="945.7793">Repository</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="24" x="761.5" y="961.2637">[Git]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="775.5" y="977.7207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="175" x="684" y="994.6602">Code plus the agent's own</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="187" x="680" y="1011.5996">configuration: CLAUDE.md, .</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="176" x="683.5" y="1028.5391">claude/rules, .claude/skills,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="152" x="697.5" y="1045.4785">hooks, scripts/verify.sh</text><!--MD5=[77b6a0c736885375a3ffb1a308147d21]
+entity pr--><rect fill="#438DD5" height="157.9355" style="stroke: #3C7FC0; stroke-width: 1.5;" width="225" x="912" y="910.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="186" x="929.5" y="936.2793">Pull request and branch</text><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="983.5" y="955.6387">protection</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="165" x="942" y="971.123">[GitHub PRs, CODEOWNERS]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1026.5" y="987.5801"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="201" x="922" y="1004.5195">Draft PR on a claude/* branch;</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="169" x="938" y="1021.459">required checks, required</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="179" x="933" y="1038.3984">human approval, protected</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="31" x="1009" y="1055.3379">main</text><!--MD5=[25f719494bd62b57f2de0576f80f7d6b]
+entity ci--><rect fill="#438DD5" height="121.6367" style="stroke: #3C7FC0; stroke-width: 1.5;" width="204" x="916.5" y="1189.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="139" x="949" y="1214.7793">GitHub Actions CI</text><text fill="#FFFFFF" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="92" x="972.5" y="1230.2637">[GitHub Actions]</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1020.5" y="1246.7207"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="180" x="926.5" y="1263.6602">Re-runs scripts/verify.sh on</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="131" x="951" y="1280.5996">clean infrastructure,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="178" x="929.5" y="1297.5391">independently of the agent</text><!--MD5=[3d99d59a27ec55cd9b0b1490801f78bc]
+entity dev--><rect fill="#08427B" height="73.2383" style="stroke: #073B6F; stroke-width: 1.5;" width="221" x="6" y="158.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="83" x="75" y="183.7793">Developer</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="118.5" y="201.2012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="201" x="16" y="218.1406">Labels the ticket claude-ready</text><!--MD5=[007a3c9942f6e4f6a759c1fa9377df5e]
+entity rev--><rect fill="#08427B" height="90.1777" style="stroke: #073B6F; stroke-width: 1.5;" width="230" x="909.5" y="600.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="183" x="933" y="625.7793">Code owner / reviewer</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1026.5" y="643.2012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="206" x="919.5" y="660.1406">Approves and merges; the only</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="938" y="677.0801">step that is not automated</text><!--MD5=[6560413d2c768a067e86ba8ee0659e03]
+link dev to jira--><path d="M139,231.4793 C158.34,260.3893 188.15,301.0493 220.5,330.7793 C231.05,340.4793 242.67,349.8293 254.65,358.6593 " fill="none" id="dev-&gt;jira" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="258.72,361.6293,253.7976,353.0987,254.6776,358.6867,249.0896,359.5667,258.72,361.6293" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="143" x="221.5" y="305.4043">Writes and labels tickets</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="49" x="268.5" y="319.9238">[HTTPS]</text><!--MD5=[cf588d3c95d1c3b7cd428f82e55198db]
+link jira to rule--><path d="M373.18,499.8493 C373.07,522.3493 372.95,547.4393 372.85,570.3293 " fill="none" id="jira-&gt;rule" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="372.82,575.4793,376.8457,566.4908,372.8343,570.4793,368.8457,566.4679,372.82,575.4793" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="373.5" y="542.4043">Label added event</text><!--MD5=[79eb0a40feae139584bf6a428ffc99c5]
+link rule to sched--><path d="M328.79,715.0193 C323.84,725.3393 319.51,736.1093 316.5,746.7793 C301.03,801.6393 299.14,866.2593 300.79,914.9193 " fill="none" id="rule-&gt;sched" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="300.98,920.1693,304.6422,911.0266,300.7939,915.1728,296.6478,911.3244,300.98,920.1693" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="126" x="317.5" y="759.4043">Fires the task with the</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="341" y="773.9238">issue key only</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="125" x="318" y="788.4434">[HTTPS POST, bearer</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="36" x="364" y="802.9629">token]</text><!--MD5=[fbc10216f0b7f98af0c607f72c26fc93]
+link sched to session--><path d="M265.68,1059.6593 C254.88,1085.6993 247.87,1115.7993 254.5,1143.7793 C256.46,1152.0393 259.17,1160.3893 262.34,1168.5793 " fill="none" id="sched-&gt;session" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="264.37,1173.6493,264.7414,1163.8074,262.513,1169.0069,257.3136,1166.7786,264.37,1173.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="130" x="255.5" y="1118.4043">Starts one session per</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="32" x="306" y="1132.9238">ticket</text><!--MD5=[84e8094b347bb4dd58cd78e347499f7b]
+link session to mcp--><path d="M371.2,1173.5793 C378.91,1163.7093 386.52,1153.6093 393.5,1143.7793 C495.26,1000.4493 552.7,975.9293 600.5,806.7793 C664.21,581.3393 651.53,479.9793 520.5,285.7793 C511.94,273.0893 500.93,261.8593 488.81,252.0093 " fill="none" id="session-&gt;mcp" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="484.65,248.7293,489.222,257.4527,488.5696,251.8335,494.1888,251.1812,484.65,248.7293" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="638.5" y="627.9043">Reads the ticket, posts</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="638.5" y="642.4238">the plan, status and PR</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="20" x="696.5" y="656.9434">link</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="81" x="666" y="671.4629">[OAuth / MCP]</text><!--MD5=[4ed113a86c8a64836ddc2813f586fb41]
+link mcp to jira--><path d="M374.98,255.9093 C374.72,286.3093 374.41,323.4693 374.13,355.5693 " fill="none" id="mcp-&gt;jira" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="374.09,360.6793,378.167,351.7139,374.1329,355.6795,370.1673,351.6453,374.09,360.6793" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="375.5" y="298.4043">Reads and writes work</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="32" x="427.5" y="312.9238">items</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="64" x="411.5" y="327.4434">[Jira REST]</text><!--MD5=[e8a0150093d5e4f130f56e68e5ea838a]
+link session to secrets--><path d="M306.01,1326.9893 C305.39,1358.4293 304.67,1394.8993 304.04,1426.5893 " fill="none" id="session-&gt;secrets" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="303.94,1431.6293,308.1192,1422.7111,304.04,1426.6303,300.1208,1422.5511,303.94,1431.6293" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="115" x="307" y="1369.4043">Loads environment,</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="305.5" y="1383.9238">allowlist and cached</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="33" x="349.5" y="1398.4434">setup</text><!--MD5=[456eddf8d871ccb50058ba24dbb0224f]
+link session to repo--><path d="M422.2,1227.8993 C485.89,1212.0893 564.18,1185.8193 624.5,1143.7793 C645.51,1129.1393 643.2,1117.6693 660.5,1098.7793 C671.38,1086.8993 683.29,1074.7193 695.16,1063.0193 " fill="none" id="session-&gt;repo" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="698.85,1059.4093,689.6224,1062.8518,695.2789,1062.9089,695.2218,1068.5655,698.85,1059.4093" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="661.5" y="1111.4043">Clones, then pushes</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="109" x="667.5" y="1125.9238">claude/* branches</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="119" x="662.5" y="1140.4434">[GitHub App, HTTPS]</text><!--MD5=[b81a31045064c7910ca90d6f45d8e098]
+link repo to session--><path d="M669.81,1032.5893 C638.14,1044.8293 603.07,1057.8493 570.5,1068.7793 C524.89,1084.0893 505.74,1070.9593 466.5,1098.7793 C446.48,1112.9693 451.19,1125.7893 434.5,1143.7793 C426.31,1152.6093 417.39,1161.3793 408.2,1169.8693 " fill="none" id="repo-&gt;session" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="404.25,1173.4893,413.59,1170.3646,407.9387,1170.1139,408.1894,1164.4626,404.25,1173.4893" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="145" x="467.5" y="1118.4043">Supplies skills, rules and</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="499.5" y="1132.9238">the verify gate</text><!--MD5=[06fa08c11ab10b850393550b38c8dc1f]
+link session to pr--><path d="M422.07,1224.3593 C562.69,1193.7293 783.21,1145.5693 787.5,1143.7793 C794.56,1140.8393 851.23,1104.2893 907.38,1067.6593 " fill="none" id="session-&gt;pr" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="911.76,1064.7993,902.0361,1066.3632,907.5714,1067.5298,906.4049,1073.065,911.76,1064.7993" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="147" x="857.5" y="1111.4043">Opens a draft PR with the</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104" x="880.5" y="1125.9238">verification report</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="72" x="896.5" y="1140.4434">[GitHub App]</text><!--MD5=[2afae50afe51a70d9c69568724fbe8ad]
+link pr to ci--><path d="M1022.68,1069.0393 C1021.83,1105.7193 1020.83,1148.9293 1020.02,1183.8493 " fill="none" id="pr-&gt;ci" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="1019.9,1188.9393,1024.1046,1180.0331,1020.0143,1183.9406,1016.1067,1179.8502,1019.9,1188.9393" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="117" x="1022.5" y="1125.9043">Triggers the checks</text><!--MD5=[6065182d7e9ec6ffe0f9371ee96455b6]
+link pr to sched--><path d="M986.67,910.5493 C965.04,874.6093 934.24,835.5693 894.5,814.7793 C811.31,771.2493 514.98,776.8593 455.5,805.2793 C407.47,828.2293 369.95,875.0593 344.57,915.7893 " fill="none" id="pr-&gt;sched" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="341.85,920.2193,349.9818,914.6629,344.4769,915.9649,343.1748,910.46,341.85,920.2193" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="139" x="456.5" y="766.9043">Opened event starts the</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="39" x="508" y="781.4238">review</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="47" x="504" y="795.9434">[GitHub]</text><!--MD5=[7e9f6464e051a3decdf8ec49341a62d9]
+link rev to pr--><path d="M1024.5,690.3493 C1024.5,744.4993 1024.5,837.5093 1024.5,905.3293 " fill="none" id="rev-&gt;pr" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="1024.5,910.5793,1028.5,901.5793,1024.5,905.5793,1020.5,901.5793,1024.5,910.5793" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="134" x="1025.5" y="766.9043">Reviews the report and</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="45" x="1071.5" y="781.4238">merges</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="49" x="1069.5" y="795.9434">[HTTPS]</text><rect fill="#DDDDDD" height="115.6367" rx="5" ry="5" style="stroke: #000000; stroke-width: 1.0;" width="166" x="1013" y="1629.7793"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="1061" y="1650.3418"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="34" x="1064" y="1650.3418">Type</text><rect fill="#08427B" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="1019" y="1653.7188"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1043" y="1667.2813"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="45" x="1065" y="1667.2813">person</text><rect fill="#686868" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="1019" y="1670.6582"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1043" y="1684.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="102" x="1065" y="1684.2207">external person</text><rect fill="#1168BD" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="1019" y="1687.5977"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1031" y="1701.1602"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="47" x="1065" y="1701.1602">system</text><rect fill="#999999" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="1019" y="1704.5371"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1043" y="1718.0996"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="1065" y="1718.0996">external system</text><rect fill="#438DD5" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="1019" y="1721.4766"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="1031" y="1735.0391"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="61" x="1065" y="1735.0391">container</text><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1636.7793" y2="1636.7793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1653.7188" y2="1653.7188"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1670.6582" y2="1670.6582"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1687.5977" y2="1687.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1704.5371" y2="1704.5371"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1721.4766" y2="1721.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1173" y1="1738.416" y2="1738.416"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1019" x2="1019" y1="1636.7793" y2="1738.416"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1061" x2="1061" y1="1636.7793" y2="1738.416"/><line style="stroke: #000000; stroke-width: 1.0;" x1="1173" x2="1173" y1="1636.7793" y2="1738.416"/><!--MD5=[52b0a75c7eb0f6f8d11e859b30db3efc]
+@startuml
+
+
+
+
+
+skinparam defaultTextAlignment center
+
+skinparam wrapWidth 200
+skinparam maxMessageSize 150
+
+skinparam rectangle {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam database {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam Arrow {
+    Color #666666
+    FontColor #666666
+    FontSize 12
+}
+
+skinparam rectangle<<boundary>> {
+    Shadowing false
+    StereotypeFontSize 0
+    FontColor #444444
+    BorderColor #444444
+    BorderStyle dashed
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+
+skinparam rectangle<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+
+skinparam rectangle<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam rectangle<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+skinparam database<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam database<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+skinparam database<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+
+
+
+
+
+
+title Jira-to-PR Automation — container view (trust zones shown as boundaries)
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 210
+
+rectangle "==Developer\n\n Labels the ticket claude-ready" <<person>> as dev
+rectangle "==Code owner / reviewer\n\n Approves and merges; the only step that is not automated" <<person>> as rev
+
+rectangle "==Trust zone 1 — Atlassian Cloud (customer tenant)\n<size:12>[System]</size>" <<boundary>> as atlassian {
+  rectangle "==Jira project\n//<size:12>[Jira Cloud (SCRUM)]</size>//\n\n Tickets written to the enterprise template; labels drive the state machine; comments carry plans and results" <<container>> as jira
+  rectangle "==Jira Automation rule\n//<size:12>[Jira Automation]</size>//\n\n Sends only the issue key to the task trigger when claude-ready is added. The bearer token is stored in the rule" <<container>> as rule
+  rectangle "==Atlassian MCP endpoint\n//<size:12>[Rovo MCP over OAuth]</size>//\n\n Reads and writes Jira as the task owner, so the user's own project permissions still apply" <<container>> as mcp
+}
+
+rectangle "==Trust zone 2 — Anthropic Cloud (managed)\n<size:12>[System]</size>" <<boundary>> as anthropic {
+  rectangle "==Scheduled task service\n//<size:12>[Claude Code scheduled tasks]</size>//\n\n Three tasks for scoping, build and review. Fired on a schedule, by API trigger or by a GitHub event" <<container>> as sched
+  rectangle "==Cloud session sandbox\n//<size:12>[Ephemeral Linux VM, Docker, Postgres, Playwright]</size>//\n\n One isolated session per ticket; clones the repo, runs the skills, runs the tests. Destroyed after the run" <<container>> as session
+  database "==Environment and secrets\n//<size:12>[Managed environment config]</size>//\n\n Network allowlist, setup script cache, test-mode network secrets the sandbox uses but never reads" <<container>> as secrets
+}
+
+rectangle "==Trust zone 3 — GitHub Cloud\n<size:12>[System]</size>" <<boundary>> as githubzone {
+  rectangle "==Repository\n//<size:12>[Git]</size>//\n\n Code plus the agent's own configuration: CLAUDE.md, .claude/rules, .claude/skills, hooks, scripts/verify.sh" <<container>> as repo
+  rectangle "==Pull request and branch protection\n//<size:12>[GitHub PRs, CODEOWNERS]</size>//\n\n Draft PR on a claude/* branch; required checks, required human approval, protected main" <<container>> as pr
+  rectangle "==GitHub Actions CI\n//<size:12>[GitHub Actions]</size>//\n\n Re-runs scripts/verify.sh on clean infrastructure, independently of the agent" <<container>> as ci
+}
+
+dev - -> jira : "===Writes and labels tickets\n//<size:12>[HTTPS]</size>//"
+jira - -> rule : "===Label added event"
+rule - -> sched : "===Fires the task with the issue key only\n//<size:12>[HTTPS POST, bearer token]</size>//"
+sched - -> session : "===Starts one session per ticket"
+
+session - -> mcp : "===Reads the ticket, posts the plan, status and PR link\n//<size:12>[OAuth / MCP]</size>//"
+mcp - -> jira : "===Reads and writes work items\n//<size:12>[Jira REST]</size>//"
+session - -> secrets : "===Loads environment, allowlist and cached setup"
+session - -> repo : "===Clones, then pushes claude/* branches\n//<size:12>[GitHub App, HTTPS]</size>//"
+repo - -> session : "===Supplies skills, rules and the verify gate"
+session - -> pr : "===Opens a draft PR with the verification report\n//<size:12>[GitHub App]</size>//"
+
+pr - -> ci : "===Triggers the checks"
+pr - -> sched : "===Opened event starts the review\n//<size:12>[GitHub]</size>//"
+rev - -> pr : "===Reviews the report and merges\n//<size:12>[HTTPS]</size>//"
+
+hide stereotype
+legend right
+|=              |= Type |
+|<#08427B>      | person |
+|<#686868>      | external person |
+|<#1168BD>   | system |
+|<#999999>      | external system |
+|<#438DD5>   | container |
+endlegend
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

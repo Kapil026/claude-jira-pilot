@@ -1,0 +1,103 @@
+@startuml
+title Jira-to-PR Automation — end-to-end flow and quality gates
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam maxMessageSize 180
+skinparam ParticipantPadding 12
+skinparam BoxPadding 14
+skinparam ArrowColor #44546A
+skinparam ArrowFontColor #1F2933
+skinparam ArrowFontSize 11
+skinparam ActorBorderColor #073B6F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam ActorFontColor #1F2933
+skinparam SequenceLifeLineBorderColor #8A94A6
+skinparam SequenceGroupBorderColor #44546A
+skinparam SequenceGroupHeaderFontColor #073B6F
+skinparam SequenceGroupBackgroundColor #FFFFFF
+skinparam SequenceDividerBackgroundColor #EEF2F7
+skinparam NoteBackgroundColor #FFF8E1
+skinparam NoteBorderColor #C9A227
+skinparam NoteFontColor #4A3B00
+skinparam ParticipantBorderColor #073B6F
+skinparam ParticipantBackgroundColor #438DD5
+skinparam ParticipantFontColor #FFFFFF
+skinparam ParticipantFontStyle bold
+skinparam sequenceBoxBorderColor #C9D3E0
+skinparam sequenceBoxFontColor #1F2933
+skinparam sequenceBoxFontStyle bold
+
+actor "Developer" as dev
+actor "Reviewer" as rev
+
+box "Atlassian Cloud" #F2F6FA
+  participant "Jira project" as jira
+  participant "Automation rule" as rule
+end box
+
+box "Anthropic Cloud" #F3F2FA
+  participant "Scheduled tasks" as sched
+  participant "Cloud session\n(sandbox)" as ses
+end box
+
+box "GitHub Cloud" #F2FAF4
+  participant "Repository" as repo
+  participant "Pull request" as pr
+  participant "Actions CI" as ci
+end box
+
+autonumber "<b>[0]"
+
+dev -> jira : Write ticket to the template, add label claude-ready
+jira -> rule : Label added event
+rule -> sched : POST issue key to the task trigger\n(bearer token in the rule)
+sched -> ses : Start one isolated session for this ticket
+
+group Gate 1 — intake and eligibility
+  ses -> jira : Read ticket, parent, comments and plan
+  alt Ticket incomplete or out of scope
+    ses -> jira : Post numbered questions, label claude-blocked
+    note right of ses : Run ends. No branch, no PR.
+  else Ticket is ready
+    ses -> jira : Move to In Progress, label claude-in-progress
+  end
+end
+
+ses -> repo : Clone; load CLAUDE.md, rules, skills and hooks
+
+group Gate 2 — baseline and test first
+  ses -> ses : Record the baseline test result on main
+  ses -> ses : Write failing tests for each acceptance criterion
+end
+
+ses -> ses : Implement the smallest change that passes
+
+group Gate 3 — verification (max 3 attempts)
+  ses -> ses : scripts/verify.sh — lint, format, strict types, tests, coverage
+  alt Still failing after 3 attempts
+    ses -> jira : Report the failure, label claude-failed
+    note right of ses : Run ends without a PR.
+  end
+end
+
+ses -> ses : Self-review the diff: scope, size, secrets, criteria coverage
+ses -> repo : Push branch claude/<key>-<slug>, commits prefixed [KEY]
+ses -> pr : Open a DRAFT pull request with the verification report
+ses -> jira : Comment with the PR link, move to In Review, label claude-pr-ready
+
+group Gate 4 — independent checks
+  pr -> ci : Re-run verify.sh on clean infrastructure
+  pr -> sched : pull_request.opened
+  sched -> pr : Reviewer agent posts severity-tagged comments and one verdict
+end
+
+group Gate 5 — human decision
+  rev -> pr : Read the report, skim the diff
+  rev -> pr : Approve and merge, or request changes
+end
+
+pr -> jira : Merged — ticket moves to Done
+
+@enduml

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1771px" preserveAspectRatio="none" style="width:814px;height:1771px;" version="1.1" viewBox="0 0 814 1771" width="814px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="506" x="153" y="17.4375">Jira-to-PR Automation — inside the cloud session sandbox</text><!--MD5=[5fbb2970f8717e25d59130475c312404]
+cluster session--><rect fill="#FFFFFF" height="1395" style="stroke: #444444; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" width="756" x="22" y="198.7793"/><text fill="#444444" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="307" x="246.5" y="216.2793">Cloud session sandbox (one per ticket)</text><text fill="#444444" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="66" x="367" y="231.7637">[Container]</text><!--MD5=[fd653a43105205fc53e935418e72fe3b]
+entity context--><rect fill="#85BBF0" height="155.5156" style="stroke: #78A8D8; stroke-width: 1.5;" width="224" x="538" y="722.2793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="120" x="590" y="747.7793">Project context</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="196" x="552" y="763.2637">[CLAUDE.md + .claude/rules/*.md]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="652" y="779.7207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="551" y="796.6602">Always-loaded repo map and</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="548" y="813.5996">commands; path-scoped rules</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="177" x="559.5" y="830.5391">load only for the files being</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="187" x="554.5" y="847.4785">touched, so large repos stay</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="41" x="629.5" y="864.418">cheap</text><!--MD5=[7ecfe4c40f5713fca40df2c68ac75972]
+entity intake--><rect fill="#85BBF0" height="138.5762" style="stroke: #78A8D8; stroke-width: 1.5;" width="216" x="121" y="250.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="99" x="179.5" y="276.2793">ticket-intake</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="32" x="213" y="291.7637">[Skill]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="231" y="308.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="187" x="133.5" y="325.1602">Reads the ticket, parent and</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="188" x="133" y="342.0996">comments; checks eligibility;</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="192" x="131" y="359.0391">claims the ticket by moving it</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="91" x="183.5" y="375.9785">to In Progress</text><!--MD5=[6302de19815caf32b70bfc8abcff7948]
+entity scoping--><rect fill="#85BBF0" height="155.5156" style="stroke: #78A8D8; stroke-width: 1.5;" width="212" x="38" y="480.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="113" x="87.5" y="506.2793">ticket-scoping</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="32" x="128" y="521.7637">[Skill]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="146" y="538.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="188" x="48" y="555.1602">Readiness check against the</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="55.5" y="572.0996">template; posts numbered</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="90" y="589.0391">questions, or an</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="171" x="56.5" y="605.9785">implementation plan when</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="62" x="113" y="622.918">confident</text><!--MD5=[a66f10a8ed9cc23427e93014a4335ffd]
+entity tasktype--><rect fill="#85BBF0" height="136.1563" style="stroke: #78A8D8; stroke-width: 1.5;" width="224" x="285" y="490.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="124" x="335" y="516.2793">Task-type skills</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="179" x="307.5" y="531.7637">[bugfix-with-repro, feature-by-</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="132" x="331" y="546.2832">pattern, add-unit-tests]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="399" y="562.7402"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="295" y="579.6797">The procedure for this class of</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="192" x="299" y="596.6191">change; names the reference</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="154" x="320" y="613.5586">implementation to copy</text><!--MD5=[fe67d9e4b28b1487c51e26fbdba5b833]
+entity qa--><rect fill="#85BBF0" height="174.875" style="stroke: #78A8D8; stroke-width: 1.5;" width="213" x="289.5" y="712.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="134" x="329" y="738.2793">test-design-and-</text><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="353" y="757.6387">regression</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="32" x="380" y="773.123">[Skill]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="398" y="789.5801"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="175" x="306.5" y="806.5195">Baseline run, then positive,</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="189" x="299.5" y="823.459">negative and boundary tests</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="186" x="301" y="840.3984">per criterion, plus regression</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="177" x="305.5" y="857.3379">guards and the traceability</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="41" x="375.5" y="874.2773">matrix</text><!--MD5=[35b71152e07676ad975ef23ad1bf5735]
+entity loop--><rect fill="#85BBF0" height="138.5762" style="stroke: #78A8D8; stroke-width: 1.5;" width="215" x="293.5" y="987.2793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="195" x="303.5" y="1012.7793">implement-verify-report</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="32" x="385" y="1028.2637">[Skill]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="403" y="1044.7207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="177" x="310.5" y="1061.6602">The fixed loop: plan, failing</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="188" x="305" y="1078.5996">test, smallest change, verify,</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="179" x="309.5" y="1095.5391">self-review the diff, commit</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="135" x="333.5" y="1112.4785">with the [KEY] prefix</text><!--MD5=[b2afd9b11946f240ea0f5e5093348d93]
+entity report--><rect fill="#85BBF0" height="121.6367" style="stroke: #78A8D8; stroke-width: 1.5;" width="224" x="319" y="1455.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="74" x="394" y="1481.2793">pr-report</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="32" x="415" y="1496.7637">[Skill]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="433" y="1513.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="329.5" y="1530.1602">Builds the PR body: what, why,</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="204" x="329" y="1547.0996">how, traceability, verify output,</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="115" x="373.5" y="1564.0391">risks and rollback</text><!--MD5=[a33449b1335df0f7bac9431fafe8aa27]
+entity hooks--><rect fill="#85BBF0" height="155.5156" style="stroke: #78A8D8; stroke-width: 1.5;" width="218" x="544" y="978.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="123" x="591.5" y="1004.2793">Lifecycle hooks</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="591.5" y="1019.7637">[.claude/settings.json]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="655" y="1036.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="586" y="1053.1602">SessionStart installs</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="183" x="559.5" y="1070.0996">dependencies; PostToolUse</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="554" y="1087.0391">formats each edited file; Stop</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="181" x="560.5" y="1103.9785">refuses to finish while verify</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="26" x="640" y="1120.918">fails</text><!--MD5=[432f27d108c44921b4150cc8acd1c046]
+entity guard--><rect fill="#85BBF0" height="121.6367" style="stroke: #78A8D8; stroke-width: 1.5;" width="221" x="37.5" y="995.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="176" x="60" y="1021.2793">Permission deny rules</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="123" x="86.5" y="1036.7637">[.claude/settings.json]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="150" y="1053.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="197" x="47.5" y="1070.1602">Blocks force pushes and edits</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="191" x="50.5" y="1087.0996">to CI config, the verify script,</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="143" x="76.5" y="1104.0391">settings and .env files</text><!--MD5=[43277b5e5915b8aad291fb6c6bd0e270]
+entity verify--><rect fill="#85BBF0" height="138.5762" style="stroke: #78A8D8; stroke-width: 1.5;" width="218" x="544" y="1225.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="94" x="606" y="1251.2793">Quality gate</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="99" x="603.5" y="1266.7637">[scripts/verify.sh]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="655" y="1283.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="194" x="554" y="1300.1602">Lint, format check, strict type</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="181" x="560.5" y="1317.0996">check, tests with coverage.</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="184" x="559" y="1334.0391">Exit 0 is the precondition for</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="609.5" y="1350.9785">opening a PR</text><!--MD5=[f88ec9d1e1db0cfebb04586cd6b40755]
+entity workspace--><rect fill="#85BBF0" height="104.6973" style="stroke: #78A8D8; stroke-width: 1.5;" width="223" x="50.5" y="1242.7793"/><text fill="#000000" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="113" x="105.5" y="1268.2793">Git workspace</text><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="71" x="126.5" y="1283.7637">[Repo clone]</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="164" y="1300.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="60.5" y="1317.1602">Working tree on a claude/&lt;key</text><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="110" x="107" y="1334.0996">&gt;-&lt;slug&gt; branch</text><!--MD5=[e1cc7f8be10205d51d3ab67704036bde]
+entity spec--><rect fill="#999999" height="107.1172" style="stroke: #8A8A8A; stroke-width: 1.5;" width="221" x="118.5" y="29.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="173" y="55.2793">Jira work item</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="231" y="72.7012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="171" x="141.5" y="89.6406">Acceptance criteria, edge</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="197" x="128.5" y="106.5801">cases and change boundaries</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="129" y="123.5195">— the specification for this run</text><!--MD5=[ef4043ceb7dc1c2faf75e09ccef767b4]
+link spec to intake--><path d="M229,137.0193 C229,169.0093 229,210.2993 229,245.4993 " fill="none" id="spec-&gt;intake" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="229,250.6493,233,241.6493,229,245.6493,225,241.6493,229,250.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="150" x="230" y="179.4043">Supplies the specification</text><!--MD5=[8abd139d5ee647d2a85b0cd83a422a51]
+link intake to scoping--><path d="M204.3,389.9993 C194.66,416.8193 183.53,447.7793 173.48,475.7493 " fill="none" id="intake-&gt;scoping" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="171.75,480.5793,178.5467,473.4516,173.4335,475.8712,171.0138,470.758,171.75,480.5793" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="123" x="192" y="432.4043">Uses the posted plan</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="93" x="208.5" y="446.9238">when one exists</text><!--MD5=[8c29eaa63edb3fb3d3bfe2185f909d45]
+link intake to tasktype--><path d="M302.51,389.8793 C311.24,399.5193 319.65,409.6193 327,419.7793 C341.7,440.0993 354.98,463.9593 365.94,486.0593 " fill="none" id="intake-&gt;tasktype" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="368.24,490.7493,367.8683,480.9075,366.0383,486.2601,360.6856,484.4302,368.24,490.7493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="346" y="439.9043">Selects by task type</text><!--MD5=[2cc7cae3bfef4b18c157b3c9e8bed7de]
+link tasktype to qa--><path d="M396.72,626.8093 C396.62,651.7193 396.5,680.4293 396.38,707.1893 " fill="none" id="tasktype-&gt;qa" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="396.36,712.5193,400.4114,703.5423,396.3886,707.5194,392.4115,703.4966,396.36,712.5193" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="397" y="679.4043">Hands over the test list</text><!--MD5=[37db67d19ca49b018c512358916a2559]
+link qa to loop--><path d="M397.7,887.7993 C398.3,918.4493 398.97,952.6193 399.55,982.0993 " fill="none" id="qa-&gt;loop" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="399.65,987.1693,403.4692,978.0911,399.55,982.1703,395.4708,978.2511,399.65,987.1693" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="92" x="399" y="930.4043">Tests first, then</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="61" x="416" y="944.9238">implement</text><!--MD5=[8cee2bc6c07df7378af614733b5a36f5]
+link context to loop--><path d="M574.62,878.3293 C542.02,911.6493 504.07,950.4393 471.98,983.2293 " fill="none" id="context-&gt;loop" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="468.09,987.1993,477.2388,983.5524,471.5823,983.6211,471.5136,977.9646,468.09,987.1993" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="145" x="533" y="937.9043">Constrains every change</text><!--MD5=[efe1f27d905762aa6382317a2aa8eb35]
+link loop to verify--><path d="M474.23,1126.4993 C506.07,1156.3793 543.39,1191.4093 575.68,1221.7093 " fill="none" id="loop-&gt;verify" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="579.59,1225.3893,575.7587,1216.3162,575.9419,1221.9701,570.288,1222.1532,579.59,1225.3893" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="64" x="543" y="1184.9043">Must exit 0</text><!--MD5=[e1175c8452ec98e0c01d713050aa76c5]
+link loop to workspace--><path d="M293.11,1123.9093 C269.57,1139.4893 248.77,1154.5393 239,1164.7793 C218.61,1186.1593 201.22,1213.8893 188.15,1238.1993 " fill="none" id="loop-&gt;workspace" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="185.76,1242.6993,193.5125,1236.6248,188.104,1238.2828,186.4461,1232.8744,185.76,1242.6993" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="107" x="240" y="1184.9043">Edits and commits</text><!--MD5=[39402041f03ca38abc700e0abdb03889]
+link hooks to verify--><path d="M653,1134.8893 C653,1162.4293 653,1193.3693 653,1220.6093 " fill="none" id="hooks-&gt;verify" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="653,1225.6493,657,1216.6493,653,1220.6493,649,1216.6493,653,1225.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="110" x="654" y="1177.4043">Re-runs before the</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="102" x="659.5" y="1191.9238">session may stop</text><!--MD5=[f034b60d595fe0930a051a7625c98911]
+link guard to workspace--><path d="M90.05,1118.0193 C74.24,1141.6393 63.92,1169.3693 74,1195.7793 C79.89,1211.2193 89.44,1225.7593 100.11,1238.6993 " fill="none" id="guard-&gt;workspace" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="103.46,1242.6693,100.6985,1233.2155,100.2296,1238.8529,94.5923,1238.3841,103.46,1242.6693" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="120" x="75" y="1177.4043">Blocks out-of-scope</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="36" x="118.5" y="1191.9238">writes</text><!--MD5=[cd0acf19329df527bc991ea13ee470be]
+link verify to report--><path d="M583.67,1364.8293 C555.55,1392.6393 523.24,1424.5693 495.62,1451.8893 " fill="none" id="verify-&gt;report" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="491.93,1455.5393,501.1436,1452.0595,495.4869,1452.0253,495.5212,1446.3685,491.93,1455.5393" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="148" x="549" y="1407.4043">Summary block is pasted</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="61" x="592.5" y="1421.9238">into the PR</text><!--MD5=[cdb9b473c24662305cbafe43ee7a76f8]
+link loop to report--><path d="M384.98,1126.5393 C372.81,1189.0693 360.45,1283.6993 375,1364.7793 C380.21,1393.7993 390.62,1424.5293 401.08,1450.6393 " fill="none" id="loop-&gt;report" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="403.03,1455.4593,403.3387,1445.6153,401.1435,1450.8288,395.93,1448.6337,403.03,1455.4593" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="150" x="376" y="1299.9043">Traceability and evidence</text><rect fill="#DDDDDD" height="132.5762" rx="5" ry="5" style="stroke: #000000; stroke-width: 1.0;" width="166" x="637" y="1627.7793"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="685" y="1648.3418"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="34" x="688" y="1648.3418">Type</text><rect fill="#08427B" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1651.7188"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="667" y="1665.2813"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="45" x="689" y="1665.2813">person</text><rect fill="#686868" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1668.6582"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="667" y="1682.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="102" x="689" y="1682.2207">external person</text><rect fill="#1168BD" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1685.5977"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="655" y="1699.1602"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="47" x="689" y="1699.1602">system</text><rect fill="#999999" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1702.5371"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="667" y="1716.0996"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="689" y="1716.0996">external system</text><rect fill="#438DD5" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1719.4766"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="655" y="1733.0391"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="61" x="689" y="1733.0391">container</text><rect fill="#85BBF0" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="643" y="1736.416"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="655" y="1749.9785"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="74" x="689" y="1749.9785">component</text><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1634.7793" y2="1634.7793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1651.7188" y2="1651.7188"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1668.6582" y2="1668.6582"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1685.5977" y2="1685.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1702.5371" y2="1702.5371"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1719.4766" y2="1719.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1736.416" y2="1736.416"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="797" y1="1753.3555" y2="1753.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="643" x2="643" y1="1634.7793" y2="1753.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="685" x2="685" y1="1634.7793" y2="1753.3555"/><line style="stroke: #000000; stroke-width: 1.0;" x1="797" x2="797" y1="1634.7793" y2="1753.3555"/><!--MD5=[35d7e08c139d24313f716299fec4fb07]
+@startuml
+
+
+
+
+
+skinparam defaultTextAlignment center
+
+skinparam wrapWidth 200
+skinparam maxMessageSize 150
+
+skinparam rectangle {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam database {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam Arrow {
+    Color #666666
+    FontColor #666666
+    FontSize 12
+}
+
+skinparam rectangle<<boundary>> {
+    Shadowing false
+    StereotypeFontSize 0
+    FontColor #444444
+    BorderColor #444444
+    BorderStyle dashed
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+
+skinparam rectangle<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+
+skinparam rectangle<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam rectangle<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+skinparam database<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam database<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+skinparam database<<container>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #438DD5
+    BorderColor #3C7FC0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<component>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #000000
+    BackgroundColor #85BBF0
+    BorderColor #78A8D8
+}
+
+skinparam database<<component>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #000000
+    BackgroundColor #85BBF0
+    BorderColor #78A8D8
+}
+
+
+
+
+
+title Jira-to-PR Automation — inside the cloud session sandbox
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 205
+
+rectangle "==Cloud session sandbox (one per ticket)\n<size:12>[Container]</size>" <<boundary>> as session {
+  rectangle "==Project context\n//<size:12>[CLAUDE.md + .claude/rules/*.md]</size>//\n\n Always-loaded repo map and commands; path-scoped rules load only for the files being touched, so large repos stay cheap" <<component>> as context
+  rectangle "==ticket-intake\n//<size:12>[Skill]</size>//\n\n Reads the ticket, parent and comments; checks eligibility; claims the ticket by moving it to In Progress" <<component>> as intake
+  rectangle "==ticket-scoping\n//<size:12>[Skill]</size>//\n\n Readiness check against the template; posts numbered questions, or an implementation plan when confident" <<component>> as scoping
+  rectangle "==Task-type skills\n//<size:12>[bugfix-with-repro, feature-by-pattern, add-unit-tests]</size>//\n\n The procedure for this class of change; names the reference implementation to copy" <<component>> as tasktype
+  rectangle "==test-design-and-regression\n//<size:12>[Skill]</size>//\n\n Baseline run, then positive, negative and boundary tests per criterion, plus regression guards and the traceability matrix" <<component>> as qa
+  rectangle "==implement-verify-report\n//<size:12>[Skill]</size>//\n\n The fixed loop: plan, failing test, smallest change, verify, self-review the diff, commit with the [KEY] prefix" <<component>> as loop
+  rectangle "==pr-report\n//<size:12>[Skill]</size>//\n\n Builds the PR body: what, why, how, traceability, verify output, risks and rollback" <<component>> as report
+  rectangle "==Lifecycle hooks\n//<size:12>[.claude/settings.json]</size>//\n\n SessionStart installs dependencies; PostToolUse formats each edited file; Stop refuses to finish while verify fails" <<component>> as hooks
+  rectangle "==Permission deny rules\n//<size:12>[.claude/settings.json]</size>//\n\n Blocks force pushes and edits to CI config, the verify script, settings and .env files" <<component>> as guard
+  rectangle "==Quality gate\n//<size:12>[scripts/verify.sh]</size>//\n\n Lint, format check, strict type check, tests with coverage. Exit 0 is the precondition for opening a PR" <<component>> as verify
+  rectangle "==Git workspace\n//<size:12>[Repo clone]</size>//\n\n Working tree on a claude/<key>-<slug> branch" <<component>> as workspace
+}
+
+rectangle "==Jira work item\n\n Acceptance criteria, edge cases and change boundaries — the specification for this run" <<external_system>> as spec
+
+spec - -> intake : "===Supplies the specification"
+intake - -> scoping : "===Uses the posted plan when one exists"
+intake - -> tasktype : "===Selects by task type"
+tasktype - -> qa : "===Hands over the test list"
+qa - -> loop : "===Tests first, then implement"
+context - -> loop : "===Constrains every change"
+loop - -> verify : "===Must exit 0"
+loop - -> workspace : "===Edits and commits"
+hooks - -> verify : "===Re-runs before the session may stop"
+guard - -> workspace : "===Blocks out-of-scope writes"
+verify - -> report : "===Summary block is pasted into the PR"
+loop - -> report : "===Traceability and evidence"
+
+hide stereotype
+legend right
+|=              |= Type |
+|<#08427B>      | person |
+|<#686868>      | external person |
+|<#1168BD>   | system |
+|<#999999>      | external system |
+|<#438DD5>   | container |
+|<#85BBF0>   | component |
+endlegend
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

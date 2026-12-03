@@ -1,0 +1,48 @@
+@startuml
+!include <C4/C4_Container>
+title Jira-to-PR Automation — container view (trust zones shown as boundaries)
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 210
+
+Person(dev, "Developer", "Labels the ticket claude-ready")
+Person(rev, "Code owner / reviewer", "Approves and merges; the only step that is not automated")
+
+System_Boundary(atlassian, "Trust zone 1 — Atlassian Cloud (customer tenant)") {
+  Container(jira, "Jira project", "Jira Cloud (SCRUM)", "Tickets written to the enterprise template; labels drive the state machine; comments carry plans and results")
+  Container(rule, "Jira Automation rule", "Jira Automation", "Sends only the issue key to the task trigger when claude-ready is added. The bearer token is stored in the rule")
+  Container(mcp, "Atlassian MCP endpoint", "Rovo MCP over OAuth", "Reads and writes Jira as the task owner, so the user's own project permissions still apply")
+}
+
+System_Boundary(anthropic, "Trust zone 2 — Anthropic Cloud (managed)") {
+  Container(sched, "Scheduled task service", "Claude Code scheduled tasks", "Three tasks for scoping, build and review. Fired on a schedule, by API trigger or by a GitHub event")
+  Container(session, "Cloud session sandbox", "Ephemeral Linux VM, Docker, Postgres, Playwright", "One isolated session per ticket; clones the repo, runs the skills, runs the tests. Destroyed after the run")
+  ContainerDb(secrets, "Environment and secrets", "Managed environment config", "Network allowlist, setup script cache, test-mode network secrets the sandbox uses but never reads")
+}
+
+System_Boundary(githubzone, "Trust zone 3 — GitHub Cloud") {
+  Container(repo, "Repository", "Git", "Code plus the agent's own configuration: CLAUDE.md, .claude/rules, .claude/skills, hooks, scripts/verify.sh")
+  Container(pr, "Pull request and branch protection", "GitHub PRs, CODEOWNERS", "Draft PR on a claude/* branch; required checks, required human approval, protected main")
+  Container(ci, "GitHub Actions CI", "GitHub Actions", "Re-runs scripts/verify.sh on clean infrastructure, independently of the agent")
+}
+
+Rel(dev, jira, "Writes and labels tickets", "HTTPS")
+Rel(jira, rule, "Label added event")
+Rel(rule, sched, "Fires the task with the issue key only", "HTTPS POST, bearer token")
+Rel(sched, session, "Starts one session per ticket")
+
+Rel(session, mcp, "Reads the ticket, posts the plan, status and PR link", "OAuth / MCP")
+Rel(mcp, jira, "Reads and writes work items", "Jira REST")
+Rel(session, secrets, "Loads environment, allowlist and cached setup")
+Rel(session, repo, "Clones, then pushes claude/* branches", "GitHub App, HTTPS")
+Rel(repo, session, "Supplies skills, rules and the verify gate")
+Rel(session, pr, "Opens a draft PR with the verification report", "GitHub App")
+
+Rel(pr, ci, "Triggers the checks")
+Rel(pr, sched, "Opened event starts the review", "GitHub")
+Rel(rev, pr, "Reviews the report and merges", "HTTPS")
+
+LAYOUT_WITH_LEGEND()
+@enduml
