@@ -1,4 +1,4 @@
-from taskapi.domain.models import Priority, Task, TaskCreate, TaskUpdate
+from taskapi.domain.models import Priority, Status, Task, TaskCreate, TaskStats, TaskUpdate
 
 _PRIORITY_RANK = {Priority.HIGH: 0, Priority.MEDIUM: 1, Priority.LOW: 2}
 
@@ -51,3 +51,16 @@ def sort_by_priority(tasks: list[Task]) -> list[Task]:
     The input list is not modified.
     """
     return sorted(tasks, key=lambda t: (_PRIORITY_RANK[t.priority], t.id))
+
+
+def count_by_status(tasks: list[Task]) -> TaskStats:
+    """Return the task total plus a count per status.
+
+    The input list is not modified.
+    """
+    return TaskStats(
+        total=len(tasks),
+        todo=sum(1 for task in tasks if task.status is Status.TODO),
+        in_progress=sum(1 for task in tasks if task.status is Status.IN_PROGRESS),
+        done=sum(1 for task in tasks if task.status is Status.DONE),
+    )
