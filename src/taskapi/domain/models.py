@@ -31,3 +31,10 @@ class Task(BaseModel):
     title: str
     status: Status = Status.TODO
     priority: Priority = Priority.MEDIUM
+
+
+class TaskStats(BaseModel):
+    total: int
+    todo: int
+    in_progress: int
+    done: int

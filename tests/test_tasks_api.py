@@ -66,3 +66,38 @@ def test_delete_missing_task_returns_404(client: TestClient) -> None:
 
     assert response.status_code == 404
     assert response.json() == {"detail": "Task not found"}
+
+
+def test_stats_on_empty_store_returns_all_zeros(client: TestClient) -> None:
+    response = client.get("/tasks/stats")
+
+    assert response.status_code == 200
+    assert response.json() == {"total": 0, "todo": 0, "in_progress": 0, "done": 0}
+
+
+def test_stats_counts_one_task_per_status(client: TestClient) -> None:
+    client.post("/tasks", json={"title": "A"})
+    client.post("/tasks", json={"title": "B"})
+    client.post("/tasks", json={"title": "C"})
+    client.patch("/tasks/2", json={"status": "in_progress"})
+    client.patch("/tasks/3", json={"status": "done"})
+
+    response = client.get("/tasks/stats")
+
+    assert response.status_code == 200
+    assert response.json() == {"total": 3, "todo": 1, "in_progress": 1, "done": 1}
+
+
+def test_get_task_by_numeric_id_still_returns_that_task(client: TestClient) -> None:
+    client.post("/tasks", json={"title": "A"})
+
+    response = client.get("/tasks/1")
+
+    assert response.status_code == 200
+    assert response.json() == {"id": 1, "title": "A", "status": "todo", "priority": "medium"}
+
+
+def test_get_task_with_non_numeric_id_returns_422(client: TestClient) -> None:
+    response = client.get("/tasks/not-an-id")
+
+    assert response.status_code == 422

@@ -1,7 +1,12 @@
 from fastapi import APIRouter, Depends, HTTPException, Request, status
 
-from taskapi.domain.models import Task, TaskCreate, TaskUpdate
-from taskapi.domain.service import TaskNotFoundError, TaskStore, sort_by_priority
+from taskapi.domain.models import Task, TaskCreate, TaskStats, TaskUpdate
+from taskapi.domain.service import (
+    TaskNotFoundError,
+    TaskStore,
+    count_by_status,
+    sort_by_priority,
+)
 
 router = APIRouter(prefix="/tasks", tags=["tasks"])
 
@@ -22,6 +27,11 @@ def list_tasks(sort: str | None = None, store: TaskStore = Depends(get_store)) -
     if sort == "priority":
         return sort_by_priority(tasks)
     return tasks
+
+
+@router.get("/stats")
+def get_task_stats(store: TaskStore = Depends(get_store)) -> TaskStats:
+    return count_by_status(store.list())
 
 
 @router.get("/{task_id}")
