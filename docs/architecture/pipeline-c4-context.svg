@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="773px" preserveAspectRatio="none" style="width:1000px;height:773px;" version="1.1" viewBox="0 0 1000 773" width="1000px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="352" x="323" y="17.4375">Jira-to-PR Automation — system context</text><!--MD5=[5b0918d802b998434f0909bbbb438b02]
+entity po--><rect fill="#08427B" height="90.1777" style="stroke: #073B6F; stroke-width: 1.5;" width="240" x="171.5" y="38.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="154" x="214.5" y="63.7793">Product owner / BA</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="293.5" y="81.2012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="220" x="181.5" y="98.1406">Writes the requirement, approves</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="140" x="221.5" y="115.0801">the ticket breakdown</text><!--MD5=[3d99d59a27ec55cd9b0b1490801f78bc]
+entity dev--><rect fill="#08427B" height="90.1777" style="stroke: #073B6F; stroke-width: 1.5;" width="201" x="6" y="276.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="83" x="65" y="302.2793">Developer</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="108.5" y="319.7012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="165" x="22" y="336.6406">Writes and labels tickets,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="181" x="16" y="353.5801">answers blocking questions</text><!--MD5=[007a3c9942f6e4f6a759c1fa9377df5e]
+entity rev--><rect fill="#08427B" height="90.1777" style="stroke: #073B6F; stroke-width: 1.5;" width="226" x="734.5" y="276.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="183" x="756" y="302.2793">Code owner / reviewer</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="849.5" y="319.7012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="202" x="744.5" y="336.6406">Reviews the generated PR and</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="61" x="817" y="353.5801">merges it</text><!--MD5=[1d8ba456a91f873e5b27d3ebd8999ba9]
+entity platform--><rect fill="#1168BD" height="160.3555" style="stroke: #3C7FC0; stroke-width: 1.5;" width="238" x="449.5" y="241.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="176" x="478.5" y="267.2793">Jira-to-PR Automation</text><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="67" x="535" y="286.6387">Platform</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="570.5" y="304.0605"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="466.5" y="321">Turns a ready Jira ticket into a</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="214" x="459.5" y="337.9395">tested draft pull request: scopes</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="143" x="495" y="354.8789">it, writes a failing test,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="203" x="465" y="371.8184">implements, verifies, opens the</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="180" x="478.5" y="388.7578">PR and reports back to Jira</text><!--MD5=[ed435d10e1a76fc2644468ce9df5e410]
+entity jira--><rect fill="#999999" height="124.0566" style="stroke: #8A8A8A; stroke-width: 1.5;" width="219" x="69" y="521.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="79" x="139" y="547.2793">Jira Cloud</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="180.5" y="564.7012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="195" x="79" y="581.6406">Work tracking: tickets, labels,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="185" x="84" y="598.5801">statuses, comments. Project</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="191" x="81" y="615.5195">permissions decide who sees</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="162.5" y="632.459">what</text><!--MD5=[df8df8468f1e31d65ed0adbb62fb4755]
+entity confluence--><rect fill="#999999" height="107.1172" style="stroke: #8A8A8A; stroke-width: 1.5;" width="239" x="349" y="530.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="91" x="423" y="555.7793">Confluence</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="470.5" y="573.2012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="206" x="363.5" y="590.1406">Requirement documents (BRD /</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="215" x="359" y="607.0801">PRD) used to generate the ticket</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="26" x="455.5" y="624.0195">tree</text><!--MD5=[608d1cc913e673ee5f798ece544755a2]
+entity github--><rect fill="#999999" height="107.1172" style="stroke: #8A8A8A; stroke-width: 1.5;" width="212" x="636.5" y="530.2793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="54" x="715.5" y="555.7793">GitHub</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="744.5" y="573.2012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="161" x="660" y="590.1406">Source of truth for code:</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="172" x="654.5" y="607.0801">repositories, pull requests,</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="192" x="646.5" y="624.0195">Actions CI, branch protection</text><!--MD5=[1729cd35d55f98b869577ea5b63d9f84]
+entity idp--><rect fill="#999999" height="107.1172" style="stroke: #8A8A8A; stroke-width: 1.5;" width="223" x="457" y="29.7793"/><text fill="#FFFFFF" font-family="Helvetica" font-size="16" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="502" y="55.2793">Identity provider</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="570.5" y="72.7012"/><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="189" x="472" y="89.6406">SSO and SCIM: decides who</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="199" x="467" y="106.5801">may use the platform and with</text><text fill="#FFFFFF" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="66" x="535.5" y="123.5195">which role</text><!--MD5=[27579a3ca6f54354f79eb97dea479ef3]
+link po to confluence--><path d="M279.1,128.5693 C259.54,208.2093 230.7,377.8793 302.5,491.7793 C313.08,508.5693 327.91,522.4993 344.39,533.9893 " fill="none" id="po-&gt;confluence" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="348.61,536.8593,343.4264,528.4849,344.4786,534.0431,338.9204,535.0952,348.61,536.8593" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="132" x="266.5" y="326.4043">Writes requirements in</text><!--MD5=[7a34532004650cc83158413e281e56fb]
+link po to platform--><path d="M327.67,128.5593 C349.71,154.2493 379.19,186.4193 408.5,211.7793 C419.92,221.6593 432.26,231.4293 444.84,240.8193 " fill="none" id="po-&gt;platform" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="449.12,243.9893,444.2514,235.4279,445.0962,241.0214,439.5027,241.8661,449.12,243.9893" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="100" x="433" y="179.4043">Requests a ticket</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="150" x="409.5" y="193.9238">breakdown and approves</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="481" y="208.4434">it</text><!--MD5=[6560413d2c768a067e86ba8ee0659e03]
+link dev to jira--><path d="M97.35,366.8793 C92.06,401.8193 88.97,451.3193 103.5,491.7793 C106.65,500.5593 111.06,509.0993 116.17,517.1993 " fill="none" id="dev-&gt;jira" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="119.08,521.6493,117.4928,511.9292,116.3395,517.4672,110.8015,516.3139,119.08,521.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="105" x="125" y="451.9043">Writes tickets and</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="146" x="104.5" y="466.4238">applies the claude-ready</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="41" x="158.5" y="480.9434">label in</text><!--MD5=[ed610b9456cb8a585e93d07f1f390a80]
+link rev to github--><path d="M842.23,367.0493 C836.91,402.0893 826.77,451.6293 808.5,491.7793 C803.22,503.3793 796.33,514.9893 789.01,525.8493 " fill="none" id="rev-&gt;github" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="786.07,530.1293,794.4649,524.979,788.9026,526.0091,787.8726,520.4468,786.07,530.1293" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="146" x="829.5" y="458.9043">Reviews and merges pull</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65" x="871.5" y="473.4238">requests in</text><!--MD5=[0de5d42dce0d32b176d62e6981b63888]
+link platform to jira--><path d="M449.18,388.8393 C440.21,393.3393 431.25,397.6993 422.5,401.7793 C389.58,417.1193 377.38,412.6693 346.5,431.7793 C307.88,455.6693 269.83,488.8393 239.73,518.0093 " fill="none" id="platform-&gt;jira" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="236.1,521.5493,245.3346,518.1257,239.6782,518.057,239.7469,512.4005,236.1,521.5493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="119" x="360" y="444.4043">Reads tickets, posts</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="96" x="373" y="458.9238">plans and status</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="144" x="347.5" y="473.4434">[OAuth, acting as the task</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="40" x="401" y="487.9629">owner]</text><!--MD5=[5445986fb635dd3438fc33dfe641b969]
+link platform to confluence--><path d="M536.27,401.8493 C532.26,411.9093 528.26,422.0693 524.5,431.7793 C512.57,462.5893 499.72,497.1293 489.35,525.3893 " fill="none" id="platform-&gt;confluence" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="487.57,530.2293,494.4307,523.1632,489.2959,525.5366,486.9224,520.4018,487.57,530.2293" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="111" x="525.5" y="451.9043">Reads requirement</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65" x="550" y="466.4238">documents</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="43" x="561" y="480.9434">[OAuth]</text><!--MD5=[3a8d20184e1618356e56d938f9b146f6]
+link platform to github--><path d="M625.23,401.8193 C631.91,411.7893 638.48,421.9393 644.5,431.7793 C660.28,457.5493 660.48,466.1493 676.5,491.7793 C683.59,503.1293 691.62,514.9293 699.58,526.1193 " fill="none" id="platform-&gt;github" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="702.51,530.2193,700.5466,520.5681,699.6092,526.1468,694.0306,525.2094,702.51,530.2193" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="97" x="688.5" y="444.4043">Pushes claude/*</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="119" x="677.5" y="458.9238">branches and opens</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="55" x="711" y="473.4434">draft PRs</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="72" x="702.5" y="487.9629">[GitHub App]</text><!--MD5=[e003bda31a151849df44a62a76a577e8]
+link idp to platform--><path d="M568.5,137.0593 C568.5,166.2693 568.5,203.2493 568.5,236.3693 " fill="none" id="idp-&gt;platform" style="stroke: #666666; stroke-width: 1.0;"/><polygon fill="#666666" points="568.5,241.6493,572.5,232.6493,568.5,236.6493,564.5,232.6493,568.5,241.6493" style="stroke: #666666; stroke-width: 1.0;"/><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="141" x="569.5" y="179.4043">Authenticates users and</text><text fill="#666666" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="78" x="602.5" y="193.9238">assigns roles</text><text fill="#666666" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="83" x="600" y="208.4434">[SAML / SCIM]</text><rect fill="#DDDDDD" height="98.6973" rx="5" ry="5" style="stroke: #000000; stroke-width: 1.0;" width="166" x="823" y="663.7793"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="871" y="684.3418"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="34" x="874" y="684.3418">Type</text><rect fill="#08427B" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="829" y="687.7188"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="853" y="701.2813"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="45" x="875" y="701.2813">person</text><rect fill="#686868" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="829" y="704.6582"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="853" y="718.2207"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="102" x="875" y="718.2207">external person</text><rect fill="#1168BD" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="829" y="721.5977"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="841" y="735.1602"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="47" x="875" y="735.1602">system</text><rect fill="#999999" height="16.9395" style="stroke: none; stroke-width: 1.0;" width="42" x="829" y="738.5371"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="0" x="853" y="752.0996"/><text fill="#000000" font-family="Helvetica" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="875" y="752.0996">external system</text><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="670.7793" y2="670.7793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="687.7188" y2="687.7188"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="704.6582" y2="704.6582"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="721.5977" y2="721.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="738.5371" y2="738.5371"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="983" y1="755.4766" y2="755.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="829" x2="829" y1="670.7793" y2="755.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="871" x2="871" y1="670.7793" y2="755.4766"/><line style="stroke: #000000; stroke-width: 1.0;" x1="983" x2="983" y1="670.7793" y2="755.4766"/><!--MD5=[9af358112ac4f996f282d914f431e246]
+@startuml
+
+
+
+
+
+skinparam defaultTextAlignment center
+
+skinparam wrapWidth 200
+skinparam maxMessageSize 150
+
+skinparam rectangle {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam database {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam Arrow {
+    Color #666666
+    FontColor #666666
+    FontSize 12
+}
+
+skinparam rectangle<<boundary>> {
+    Shadowing false
+    StereotypeFontSize 0
+    FontColor #444444
+    BorderColor #444444
+    BorderStyle dashed
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+
+skinparam rectangle<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+
+skinparam rectangle<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam rectangle<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+skinparam database<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+skinparam database<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+
+
+
+
+
+
+
+
+
+
+title Jira-to-PR Automation — system context
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 220
+
+rectangle "==Product owner / BA\n\n Writes the requirement, approves the ticket breakdown" <<person>> as po
+rectangle "==Developer\n\n Writes and labels tickets, answers blocking questions" <<person>> as dev
+rectangle "==Code owner / reviewer\n\n Reviews the generated PR and merges it" <<person>> as rev
+
+rectangle "==Jira-to-PR Automation Platform\n\n Turns a ready Jira ticket into a tested draft pull request: scopes it, writes a failing test, implements, verifies, opens the PR and reports back to Jira" <<system>> as platform
+
+rectangle "==Jira Cloud\n\n Work tracking: tickets, labels, statuses, comments. Project permissions decide who sees what" <<external_system>> as jira
+rectangle "==Confluence\n\n Requirement documents (BRD / PRD) used to generate the ticket tree" <<external_system>> as confluence
+rectangle "==GitHub\n\n Source of truth for code: repositories, pull requests, Actions CI, branch protection" <<external_system>> as github
+rectangle "==Identity provider\n\n SSO and SCIM: decides who may use the platform and with which role" <<external_system>> as idp
+
+po - -> confluence : "===Writes requirements in"
+po - -> platform : "===Requests a ticket breakdown and approves it"
+dev - -> jira : "===Writes tickets and applies the claude-ready label in"
+rev - -> github : "===Reviews and merges pull requests in"
+
+platform - -> jira : "===Reads tickets, posts plans and status\n//<size:12>[OAuth, acting as the task owner]</size>//"
+platform - -> confluence : "===Reads requirement documents\n//<size:12>[OAuth]</size>//"
+platform - -> github : "===Pushes claude/* branches and opens draft PRs\n//<size:12>[GitHub App]</size>//"
+idp - -> platform : "===Authenticates users and assigns roles\n//<size:12>[SAML / SCIM]</size>//"
+
+hide stereotype
+legend right
+|=              |= Type |
+|<#08427B>      | person |
+|<#686868>      | external person |
+|<#1168BD>   | system |
+|<#999999>      | external system |
+endlegend
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

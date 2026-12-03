@@ -1,0 +1,32 @@
+@startuml
+!include <C4/C4_Context>
+title Jira-to-PR Automation — system context
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 220
+
+Person(po, "Product owner / BA", "Writes the requirement, approves the ticket breakdown")
+Person(dev, "Developer", "Writes and labels tickets, answers blocking questions")
+Person(rev, "Code owner / reviewer", "Reviews the generated PR and merges it")
+
+System(platform, "Jira-to-PR Automation Platform", "Turns a ready Jira ticket into a tested draft pull request: scopes it, writes a failing test, implements, verifies, opens the PR and reports back to Jira")
+
+System_Ext(jira, "Jira Cloud", "Work tracking: tickets, labels, statuses, comments. Project permissions decide who sees what")
+System_Ext(confluence, "Confluence", "Requirement documents (BRD / PRD) used to generate the ticket tree")
+System_Ext(github, "GitHub", "Source of truth for code: repositories, pull requests, Actions CI, branch protection")
+System_Ext(idp, "Identity provider", "SSO and SCIM: decides who may use the platform and with which role")
+
+Rel(po, confluence, "Writes requirements in")
+Rel(po, platform, "Requests a ticket breakdown and approves it")
+Rel(dev, jira, "Writes tickets and applies the claude-ready label in")
+Rel(rev, github, "Reviews and merges pull requests in")
+
+Rel(platform, jira, "Reads tickets, posts plans and status", "OAuth, acting as the task owner")
+Rel(platform, confluence, "Reads requirement documents", "OAuth")
+Rel(platform, github, "Pushes claude/* branches and opens draft PRs", "GitHub App")
+Rel(idp, platform, "Authenticates users and assigns roles", "SAML / SCIM")
+
+LAYOUT_WITH_LEGEND()
+@enduml

@@ -1,0 +1,40 @@
+@startuml
+!include <C4/C4_Component>
+title Jira-to-PR Automation — inside the cloud session sandbox
+
+skinparam defaultFontName "Helvetica"
+skinparam shadowing false
+skinparam ArrowFontSize 11
+skinparam wrapWidth 205
+
+Container_Boundary(session, "Cloud session sandbox (one per ticket)") {
+  Component(context, "Project context", "CLAUDE.md + .claude/rules/*.md", "Always-loaded repo map and commands; path-scoped rules load only for the files being touched, so large repos stay cheap")
+  Component(intake, "ticket-intake", "Skill", "Reads the ticket, parent and comments; checks eligibility; claims the ticket by moving it to In Progress")
+  Component(scoping, "ticket-scoping", "Skill", "Readiness check against the template; posts numbered questions, or an implementation plan when confident")
+  Component(tasktype, "Task-type skills", "bugfix-with-repro, feature-by-pattern, add-unit-tests", "The procedure for this class of change; names the reference implementation to copy")
+  Component(qa, "test-design-and-regression", "Skill", "Baseline run, then positive, negative and boundary tests per criterion, plus regression guards and the traceability matrix")
+  Component(loop, "implement-verify-report", "Skill", "The fixed loop: plan, failing test, smallest change, verify, self-review the diff, commit with the [KEY] prefix")
+  Component(report, "pr-report", "Skill", "Builds the PR body: what, why, how, traceability, verify output, risks and rollback")
+  Component(hooks, "Lifecycle hooks", ".claude/settings.json", "SessionStart installs dependencies; PostToolUse formats each edited file; Stop refuses to finish while verify fails")
+  Component(guard, "Permission deny rules", ".claude/settings.json", "Blocks force pushes and edits to CI config, the verify script, settings and .env files")
+  Component(verify, "Quality gate", "scripts/verify.sh", "Lint, format check, strict type check, tests with coverage. Exit 0 is the precondition for opening a PR")
+  Component(workspace, "Git workspace", "Repo clone", "Working tree on a claude/<key>-<slug> branch")
+}
+
+System_Ext(spec, "Jira work item", "Acceptance criteria, edge cases and change boundaries — the specification for this run")
+
+Rel(spec, intake, "Supplies the specification")
+Rel(intake, scoping, "Uses the posted plan when one exists")
+Rel(intake, tasktype, "Selects by task type")
+Rel(tasktype, qa, "Hands over the test list")
+Rel(qa, loop, "Tests first, then implement")
+Rel(context, loop, "Constrains every change")
+Rel(loop, verify, "Must exit 0")
+Rel(loop, workspace, "Edits and commits")
+Rel(hooks, verify, "Re-runs before the session may stop")
+Rel(guard, workspace, "Blocks out-of-scope writes")
+Rel(verify, report, "Summary block is pasted into the PR")
+Rel(loop, report, "Traceability and evidence")
+
+LAYOUT_WITH_LEGEND()
+@enduml
